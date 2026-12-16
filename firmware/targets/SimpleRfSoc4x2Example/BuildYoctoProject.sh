@@ -13,11 +13,11 @@ numLane=2
 numDest=32
 
 # Define number of DMA TX/RX Buffers
-rxBuffCnt=256
+rxBuffCnt=1280
 txBuffCnt=16
 
 # Define DMA Buffer Size
-buffSize=0x10000 # 64kB
+buffSize=0x100000 # 1MB
 
 ####################################################
 
